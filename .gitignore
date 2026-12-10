@@ -1,0 +1,5 @@
+# Fichiers Mac
+.DS_Store
+
+# Identifiants de la base de données
+config/db.php
